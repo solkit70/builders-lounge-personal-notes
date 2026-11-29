@@ -236,7 +236,7 @@ AI로 활용할 수 있는 예시는 아래와 같습니다.
 ### 언론 보도
 - 시애틀 코리안 데일리 (2026-10-14) — [빌더스 라운지] AI로 앱은 만들었는데, 왜 아무도 안 쓸까? · 첫 온라인 특강(10/21, 송재희 강사) 안내: https://www.seattlekdaily.com/news/articleView.html?idxno=22783
 - 시애틀코리안데일리 (2026-11-20) — [빌더스라운지 뉴스레터] 시애틀의 AI 커뮤니티 빌더스라운지 한국 스타트업과 협업 확대 · 11월 24일 모임(CloudBro 이서연 · 매니패스트 허재혁) · 멤버 소식(GOBI · 나루 우동 · 상공회의소 · H-Mart · 피클볼), 박창수 AI·IT 전문기자: http://www.seattlekdaily.com/news/articleView.html?idxno=23412
-- 시애틀코리안데일리 (2026-11-27 승인 요청, 게재 대기) — [빌더스 라운지] AI는 왜 거짓말을 할까? “‘테스트 100% 통과’라더니… 확인해 보니 거짓말이었다” · 창발 Dev 그룹 임현욱(Google Cloud) 발표를 일반 독자용으로 풀어 쓴 칼럼 · 게재되면 링크 추가 · 상세: [2026-11-23 창발 Dev 임현욱 발표 정리 - AI는 왜 거짓말을 할까 by Claude Code.md](videos/2026-11-23%20%EC%B0%BD%EB%B0%9C%20Dev%20%EC%9E%84%ED%98%84%EC%9A%B1%20%EB%B0%9C%ED%91%9C%20%EC%A0%95%EB%A6%AC%20-%20AI%EB%8A%94%20%EC%99%9C%20%EA%B1%B0%EC%A7%93%EB%A7%90%EC%9D%84%20%ED%95%A0%EA%B9%8C%20by%20Claude%20Code.md)
+- 시애틀코리안데일리 (2026-11-28 게재) — [빌더스 라운지] AI는 왜 거짓말을 할까? “‘테스트 100% 통과’라더니… 확인해 보니 거짓말이었다” · 창발 Dev 그룹 임현욱(Google Cloud) 발표를 일반 독자용으로 풀어 쓴 칼럼 · http://www.seattlekdaily.com/news/articleView.html?idxno=23565 · 상세: [2026-11-23 창발 Dev 임현욱 발표 정리 - AI는 왜 거짓말을 할까 by Claude Code.md](videos/2026-11-23%20%EC%B0%BD%EB%B0%9C%20Dev%20%EC%9E%84%ED%98%84%EC%9A%B1%20%EB%B0%9C%ED%91%9C%20%EC%A0%95%EB%A6%AC%20-%20AI%EB%8A%94%20%EC%99%9C%20%EA%B1%B0%EC%A7%93%EB%A7%90%EC%9D%84%20%ED%95%A0%EA%B9%8C%20by%20Claude%20Code.md)
 
 ### 멤버 Product
 - Gobi Space (강민석): https://www.gobispace.com/
