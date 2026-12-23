@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>품앗이 코딩 데이 · Builders Lounge</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#162137;color:#13203a;font-family:"Malgun Gothic","Apple SD Gothic Neo",sans-serif;word-break:keep-all}
+main{width:min(100vw,177.7778vh);aspect-ratio:16/9;margin:auto;container-type:inline-size;background:#f8f6ed;position:relative}
+body{min-height:100dvh;display:grid;place-items:center}
+header,footer,nav,.brand,.controls{display:flex;align-items:center}
+header,footer{position:absolute;left:5%;right:5%;justify-content:space-between;height:5.9cqw}
+header{top:0;border-bottom:1px solid #c6c8c5}footer{bottom:0;border-top:1px solid #c6c8c5}
+.brand{font:bold 1.55cqw Arial;gap:.75cqw;letter-spacing:-.04em}
+.logo{width:1.8cqw;height:1.8cqw;background:conic-gradient(#fc693e 25%,#12203a 25% 50%,#2d56db 50% 75%,#89c8a6 75%);border-radius:50%}
+.date,small{font:bold 1.05cqw Arial;letter-spacing:.07em}
+section{position:absolute;inset:6cqw 5%;display:flex;flex-direction:column;justify-content:center}
+section[hidden]{display:none}
+h1,h2,p{margin:0}h1,h2{letter-spacing:-.062em;line-height:1.23}
+h1{font-size:5.2cqw}h2{font-size:3.65cqw}em{font-style:normal;color:#284dcc}
+p{font-size:1.82cqw;line-height:1.6;letter-spacing:-.035em}
+.label{font-size:1.3cqw;font-weight:bold;color:#284dcc;margin-bottom:1.5cqw}
+.split{display:grid;grid-template-columns:1.6fr 1fr;align-items:center;gap:3cqw}
+.art{display:grid;grid-template-columns:repeat(3,1fr);aspect-ratio:1;gap:.48cqw;transform:rotate(-6deg);width:89%;margin:auto}
+.art i{background:#2851d3;border-radius:50% 50% 0 0}
+.art i:nth-child(2),.art i:nth-child(6){background:#ff7240;border-radius:100% 0 0 0}
+.art i:nth-child(3),.art i:nth-child(7){background:#98d8b5;border-radius:50%}
+.art i:nth-child(4),.art i:nth-child(9){background:#182949;border-radius:0 0 100% 0}
+.art i:nth-child(5){border:2cqw solid #ff7240;background:none;border-radius:50%}
+.art i:nth-child(8){transform:rotate(180deg)}
+.lead{margin-top:2.1cqw;color:#424e64}
+.rows{margin:2cqw 0 0}
+.row{display:grid;grid-template-columns:19cqw 1fr;align-items:center;border-top:1px solid #bfc5cc;padding:1.23cqw 0;gap:1cqw;font-size:1.74cqw;line-height:1.5;letter-spacing:-.035em}
+.row b{color:#284dcc}
+.ask{margin-top:1.8cqw;border-left:.45cqw solid #fc693e;padding-left:1.25cqw;font-weight:bold;font-size:1.94cqw}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2cqw;margin:2.7cqw 0 1cqw}
+.step{background:#e4eafa;padding:2cqw;min-height:16cqw;border-radius:.45cqw}
+.step:nth-child(2){background:#d3eddd}.step:nth-child(3){background:#ffdfce}
+h3{font-size:2.1cqw;margin:0 0 1.15cqw;letter-spacing:-.045em}
+.step p{font-size:1.65cqw}
+button{font:700 1.14cqw "Malgun Gothic",sans-serif;color:#34415a;padding:.76cqw 1cqw;background:none;border:none;cursor:pointer;border-radius:.4cqw}
+button:hover{background:#e1e7f5}button[aria-current=true]{background:#1f46c7;color:white}
+button:focus-visible{outline:.2cqw solid #fa703a}
+.controls{gap:.45cqw}.controls button{font-size:1.55cqw;border:1px solid #b8c0cc;padding:.32cqw .86cqw}
+button:disabled{opacity:.3;cursor:default}output{font:700 1.17cqw Arial;margin-right:.7cqw}
+.final{color:white;background:#2348c9;padding:3.5cqw;border-radius:.7cqw}
+.final p{color:#f1f4ff;margin-top:2cqw}
+@media print{@page{size:16in 9in;margin:0}body,main{display:block;background:white;width:100%;height:auto}header,footer{display:none}section,section[hidden]{display:flex;position:relative;inset:auto;height:56.25cqw;padding:5cqw;break-after:page;print-color-adjust:exact}section:last-of-type{break-after:auto}}
+</style></head>
+<body><main>
+<header><div class="brand"><span class="logo"></span>Builders Lounge</div><div class="date">ONLINE MEETUP　 /　 2026. 12. 22</div></header>
+<section data-name="시작">
+<div class="split"><div><div class="label">2027 빌더스라운지 운영 제안</div>
+<h1>멤버의 아이디어를<br><em>함께 실험하려면?</em></h1>
+<p class="lead">손민수 님의 ‘품앗이 코딩 데이’에서 시작해<br>첫 모임에 필요한 지원을 이야기해 봅니다.</p></div>
+<div class="art" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+</section>
+<section data-name="품앗이 코딩" hidden>
+<div class="label">손민수 님의 아이디어　 /　 품앗이 코딩 데이</div>
+<h2>내가 만든 달력을 <em>다른 멤버의 앱에서도</em></h2>
+<div class="steps">
+<div class="step"><h3>각자 만들기</h3><p>내 앱의 핵심 기능은 개인 저장소에서 개발합니다.</p></div>
+<div class="step"><h3>하나씩 나누기</h3><p>달력처럼 다른 앱에서도 쓸 수 있는 화면 요소를 공용 라이브러리에 올립니다.</p></div>
+<div class="step"><h3>다시 쓰기</h3><p>다음 멤버는 AI가 기존 달력을 먼저 찾아서 자기 앱에 맞추도록 합니다.</p></div></div>
+<p class="ask">모임이 쌓일수록 개발 시간과 토큰을 얼마나 아낄 수 있을까요?</p>
+</section>
+<section data-name="첫 실험" hidden>
+<div class="label">첫 모임 규모　 /　 두 가지 논의안</div>
+<h2>첫날에 <em>어디까지</em> 해 보면 좋을까요?</h2>
+<div class="rows">
+<div class="row"><b>민수 님의 5시간 예시</b><span>각자 만들 기능을 소개하고 개발한 뒤, 중간에 UI를 나눕니다.<br>서로의 코드를 가져다 쓰고 완성한 앱을 시연합니다.</span></div>
+<div class="row"><b>소규모 실험 제안</b><span>4~6명이 2~3시간 동안 미리 준비한 UI 하나를 서로 다른 앱에 붙여 봅니다.</span></div>
+<div class="row"><b>확인할 결과</b><span>처음부터 만드는 경우와 비교해 사용한 토큰, 걸린 시간, 직접 고쳐야 했던 부분을 기록합니다.</span></div>
+</div><p class="ask">처음 온 사람도 바로 써 볼 수 있는 부품은 무엇일까요?</p>
+</section>
+<section data-name="참여 방법" hidden>
+<div class="label">참여자 모집부터 다음 만남까지</div>
+<h2>첫 모임에 <em>시간을 내서 올 이유</em>는 뭘까요?</h2>
+<div class="rows">
+<div class="row"><b>홍보</b><span>달력 하나를 두 앱에 붙인 짧은 시연을 뉴스레터와 Slack에 소개합니다.</span></div>
+<div class="row"><b>모집</b><span>만들고 싶은 화면과 개발 환경을 미리 물어보고, 필요한 기능이 비슷한 사람을 연결합니다.</span></div>
+<div class="row"><b>당일 진행</b><span>먼저 서로의 부품을 써 봅니다. 코딩이 익숙하지 않은 분은 사용해 보고 불편한 점을 알려 주거나 설명을 다듬습니다.</span></div>
+<div class="row"><b>일주일 뒤</b><span>계속 쓰고 있는지, 어디서 막혔는지 묻고 다음 모임에서 실제 사례 하나를 나눕니다.</span></div></div>
+</section>
+<section data-name="역할 분담" hidden>
+<div class="label">박창수의 2027 운영 제안</div>
+<h2>멤버가 실험을 이끌고<br><em>빌더스라운지는 사람을 연결합니다.</em></h2>
+<div class="rows">
+<div class="row"><b>진행을 원하는 멤버</b><span>무엇을 시험할지 정하고, 예제와 진행 방법을 준비합니다. 아이디어만 나누고 싶다면 함께 이끌 사람을 찾습니다.</span></div>
+<div class="row"><b>박창수 · 빌더스라운지</b><span>정기 모임과 홍보 채널을 꾸준히 운영합니다. 실험마다 필요한 모집이나 멤버 연결을 함께 정합니다.</span></div>
+<div class="row"><b>참여 멤버</b><span>서로의 첫 사용자가 되어 피드백을 나눕니다. 다음에도 쓸 부품은 누가 관리할지 함께 정합니다.</span></div>
+</div></section>
+<section data-name="함께 정할 일" hidden>
+<div class="label">오늘 나누고 싶은 질문</div>
+<div class="final"><h2>민수 님은 어떤 부분을<br>직접 해 보고 싶으세요?</h2>
+<p>빌더스라운지에서 무엇을 도와드리면 시작하기 가장 수월할까요?</p></div>
+<p class="ask">성진 님이 참여하신다면 첫 모임에서 무엇을 얻어 가고 싶으세요?</p>
+<p class="lead">시작해 보고 싶다면 첫 실험 한 가지와 함께할 사람, 필요한 지원을 정해 봅시다.</p>
+</section>
+<footer><nav aria-label="주제 선택"></nav><div class="controls"><output aria-live="polite"></output><button id="prev" aria-label="이전 장">←</button><button id="next" aria-label="다음 장">→</button><button id="full" title="전체 화면 (F)" aria-label="전체 화면">⛶</button></div></footer>
+</main>
+<script>
+const slides=Array.from(document.querySelectorAll('section'));
+const nav=document.querySelector('nav');
+let current=0;
+const buttons=slides.map((slide,i)=>{
+ const button=document.createElement('button');
+ button.textContent=slide.dataset.name;
+ button.onclick=()=>show(i);
+ nav.append(button);
+ return button;
+});
+function show(i){
+ current=Math.max(0,Math.min(i,slides.length-1));
+ slides.forEach((slide,j)=>{
+  slide.hidden=j!==current;
+  buttons[j].setAttribute('aria-current',String(j===current));
+ });
+ document.querySelector('output').textContent=(current+1)+' / '+slides.length;
+ document.querySelector('#prev').disabled=current===0;
+ document.querySelector('#next').disabled=current===slides.length-1;
+}
+document.querySelector('#prev').onclick=()=>show(current-1);
+document.querySelector('#next').onclick=()=>show(current+1);
+async function fullscreen(){
+ if(document.fullscreenElement)await document.exitFullscreen();
+ else await document.documentElement.requestFullscreen();
+}
+document.querySelector('#full').onclick=fullscreen;
+document.addEventListener('keydown',e=>{
+ if(e.ctrlKey||e.altKey||e.metaKey)return;
+ if(e.key==='ArrowRight'||e.key==='PageDown')show(current+1);
+ else if(e.key==='ArrowLeft'||e.key==='PageUp')show(current-1);
+ else if(e.key==='Home')show(0);
+ else if(e.key==='End')show(slides.length-1);
+ else if(e.key.toLowerCase()==='f')fullscreen();
+ else if(/^[1-6]$/.test(e.key))show(Number(e.key)-1);
+ else return;
+ e.preventDefault();
+});
+show(0);
+</script></body></html>
