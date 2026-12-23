@@ -3,6 +3,8 @@
 **김성진 님의 〈Enjoy Retro Computing with an AI Agent〉를 보기 전에**  
 Builders Lounge 온라인 모임 · 2026년 12월 22일 · [발표 자료 7장 열기](http://braintraining-boardgames-319297116860.s3-website-us-west-2.amazonaws.com/retro-by-ai/#1)
 
+![발표 1장: 표지 — Enjoy Retro Computing with an AI Agent](images/retro-ai/slide-1.jpg)
+
 오래된 사진을 발견했습니다. 파일도 멀쩡하고, 사진을 편집하던 프로그램도 남아 있습니다. 그런데 그 프로그램을 실행하려면 30년 전 컴퓨터가 필요하다면 어떨까요? 어렵게 화면을 띄웠더니 이번에는 사진을 여는 단축키가 생각나지 않습니다.
 
 김성진 님이 부딪힌 문제도 비슷했습니다. 예전에 즐기던 게임과 프로그래밍 도구를 다시 써 보고 싶었습니다. 설치를 포기한 적도 있었고, 겨우 설치하고도 사용법을 잊어 손을 놓은 적도 있었습니다. 이번에는 AI와 함께 해 봤습니다.
@@ -17,6 +19,8 @@ Builders Lounge 온라인 모임 · 2026년 12월 22일 · [발표 자료 7장 �
 
 **[발표 2장](http://braintraining-boardgames-319297116860.s3-website-us-west-2.amazonaws.com/retro-by-ai/#2) · Apple II에서 IBM PC로**
 
+![발표 2장: Apple II에서 MS-DOS로](images/retro-ai/slide-2.jpg)
+
 지금은 같은 앱을 다른 휴대폰으로 옮길 때 앱스토어에서 다시 검색합니다. 초기 개인용 컴퓨터의 세계에서는 어떤 기계를 갖고 있느냐가 훨씬 중요했습니다. 컴퓨터마다 알아듣는 명령과 화면을 그리는 방식이 달랐습니다. 같은 게임을 다른 기종에서 돌아가게 하려면 제작자가 그 기종에 맞게 프로그램을 손보기도 했습니다. 이 작업을 **이식(porting)**이라고 합니다.
 
 | 시기 | 무슨 일이 있었을까요? | 발표와 만나는 지점 |
@@ -30,6 +34,8 @@ Builders Lounge 온라인 모임 · 2026년 12월 22일 · [발표 자료 7장 �
 ## 2. 옛날 게임을 하려면 운영체제도 구해야 할까?
 
 **[발표 3장](http://braintraining-boardgames-319297116860.s3-website-us-west-2.amazonaws.com/retro-by-ai/#3) · Cross Fire와 Lode Runner**
+
+![발표 3장: 옛 컴퓨터 없이 즐기는 DOS 게임](images/retro-ai/slide-3.jpg)
 
 김성진 님은 애플 II로 즐기던 게임에 DOS용 버전도 있다는 사실을 뒤늦게 발견합니다. 여기서 두 가지 방법이 만납니다. 먼저 누군가가 다른 기종용으로 만든 게임이 있습니다. 그 게임을 오늘의 컴퓨터에서 돌리기 위해 당시 기계의 동작을 흉내 내는 **에뮬레이션(emulation)**을 씁니다. 이식은 프로그램 쪽을 바꾸고, 에뮬레이션은 프로그램이 기대하는 환경을 마련합니다.
 
@@ -47,7 +53,11 @@ Builders Lounge 온라인 모임 · 2026년 12월 22일 · [발표 자료 7장 �
 
 **[발표 4장](http://braintraining-boardgames-319297116860.s3-website-us-west-2.amazonaws.com/retro-by-ai/#4)과 [5장](http://braintraining-boardgames-319297116860.s3-website-us-west-2.amazonaws.com/retro-by-ai/#5) · 설치부터 Hello World까지**
 
+![발표 4장: 가장 어려웠던 소프트웨어 설치](images/retro-ai/slide-4.jpg)
+
 옛날 프로그램은 설치 디스크가 여러 장인 경우가 있었습니다. 설치를 마쳐도 프로그램이 필요한 파일을 어디서 찾을지, 메모리를 어떻게 쓸지 정해 줘야 했습니다. 김성진 님은 메모리 설정이 잘못돼 짧은 프로그램 하나를 만드는 데도 시간이 오래 걸리고 오류가 났다고 회상합니다.
+
+![발표 5장: DOS 안의 유닉스식 도구와 RHIDE](images/retro-ai/slide-5.jpg)
 
 화면의 파란 창을 보세요. 그 안에서 사람이 쓴 글이 어떻게 컴퓨터의 동작으로 이어지는지 따라가면 등장하는 제품 이름에 자리가 생깁니다.
 
@@ -67,6 +77,8 @@ Builders Lounge 온라인 모임 · 2026년 12월 22일 · [발표 자료 7장 �
 
 **[발표 6장](http://braintraining-boardgames-319297116860.s3-website-us-west-2.amazonaws.com/retro-by-ai/#6) · VisiCalc**
 
+![발표 6장: VisiCalc 화면](images/retro-ai/slide-6.jpg)
+
 작은 빵집을 상상해 보세요. 빵 한 개를 3달러에 하루 80개 팔면 매출은 240달러입니다. 가격을 3.5달러로 올리고 판매량이 70개로 줄면 어떨까요? 매출은 245달러가 됩니다. 종이 장부에는 매번 계산을 새로 적어야 합니다. 전자 계산표에서는 ‘가격 × 수량’이라는 관계를 한 번 적어 두면 숫자를 바꿀 때마다 결과를 다시 볼 수 있습니다.
 
 이제 원가와 임대료, 한 달 영업일까지 연결해 보세요. 사장님이 “만약에…”라고 물을 때마다 다시 계산할 수 있다는 점이 [VisiCalc가 업무용 컴퓨터의 역사에서 주목받은 이유](https://www.computerhistory.org/timeline/1979/)입니다. 오늘날 엑셀에 익숙한 사람도 당시 화면 앞에서는 저장이나 수식 입력을 어디서 시작해야 할지 막막할 수 있습니다.
@@ -80,6 +92,8 @@ Builders Lounge 온라인 모임 · 2026년 12월 22일 · [발표 자료 7장 �
 ## 5. 원래 작성한 코드가 사라졌다면?
 
 **[발표 7장](http://braintraining-boardgames-319297116860.s3-website-us-west-2.amazonaws.com/retro-by-ai/#7) · 오래된 소프트웨어와 신뢰의 문제**
+
+![발표 7장: AI로 오래된 소프트웨어 고치기](images/retro-ai/slide-7.jpg)
 
 발표 후반에는 참가자들이 오래된 기업 시스템과 창고에 넣어 둔 게임 개발 키트를 떠올립니다. **메인프레임**은 대량의 업무를 안정적으로 처리하도록 만든 대형 컴퓨터입니다. **Fortran**은 과학 계산에, **COBOL**은 기업의 업무 처리에 오랫동안 쓰인 언어입니다. 웹 화면 뒤에서 오래된 프로그램이 움직이는 환경이라면, 그 동작을 설명해 줄 사람을 찾기 어려울 때 어떻게 해야 할까요?
 
