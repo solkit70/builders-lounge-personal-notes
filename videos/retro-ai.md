@@ -1,5 +1,7 @@
 # AI에게 옛날 컴퓨터를 다시 켜 달라고 한다면
 
+**한국어** · [Read in English](retro-ai-en.md)
+
 **김성진 님의 〈Enjoy Retro Computing with an AI Agent〉를 보기 전에**  
 Builders Lounge 온라인 모임 · 2026년 12월 22일 · [발표 자료 7장 열기](http://braintraining-boardgames-319297116860.s3-website-us-west-2.amazonaws.com/retro-by-ai/#1)
 
