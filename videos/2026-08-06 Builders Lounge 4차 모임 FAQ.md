@@ -62,7 +62,7 @@ tags:
 | ① | 목사님이 바이브 코딩에 빠져서 만든 앱 | 김성수 | 38:32 | https://youtu.be/vXPCbt47rok |
 | ② | Bila AI Agent 개발 업데이트 | 강민석 | 18:43 | https://youtu.be/5nlVyb6HBR0 |
 | ③ | 제가 만든 AI가 "왜 규칙을 어겼냐"고 따집니다 | 이도규 | 15:53 | https://youtu.be/dsl7CZCCAh4 |
-| ④ | AI들이 서로 대화하더니 서버를 고쳤습니다 | 손민수 | 20:22 | https://youtu.be/e9iMkxUGXfM |
+| ④ | AI들이 서로 대화하더니 서버를 고쳤습니다 | 손민수 | 20:22 | 현재 비공개 |
 
 ### Q. 영어 자막이 있나요?
 

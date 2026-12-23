@@ -99,7 +99,7 @@ sources:
 | ① | 김성수 · HebronGuide 개발기 | 38:32 | https://youtu.be/vXPCbt47rok | 화면에 구움 |
 | ② | 강민석 · Bila AI Agent 개발 업데이트 | 18:43 | https://youtu.be/5nlVyb6HBR0 | 화면에 구움 |
 | ③ | 이도규 · Quant 퀀트 투자 에이전트 | 15:53 | https://youtu.be/dsl7CZCCAh4 | 화면에 구움 |
-| ④ | 손민수 · Conductor AI 장애 대응 에이전트 | 20:22 | https://youtu.be/e9iMkxUGXfM | **CC 버튼으로 켜기** |
+| ④ | 손민수 · Conductor AI 장애 대응 에이전트 | 20:22 | 현재 비공개 | **CC 버튼으로 켜기** |
 
 **합계 1시간 33분.** ④편만 영어 자막이 자막 트랙이라 재생기의 CC 버튼을 켜야 보인다(한국어 자막도 선택 가능).
 

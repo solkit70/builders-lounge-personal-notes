@@ -93,12 +93,12 @@ Go 1.21+ · Next.js 14 · Gorilla WebSocket · client-go(Kubernetes) · PostgreS
 ## 영상
 
 **Builders Lounge 4차 ④편 — AI들이 서로 대화하더니 서버를 고쳤습니다** (20:22)
-https://youtu.be/e9iMkxUGXfM
+현재 비공개
 
 > 영어 자막은 재생기의 **CC 버튼**을 켜야 보인다. 한국어 자막도 선택 가능.
 
 **Builders Lounge 5차 — Multi-Agent AI 시스템: 시스템 장애 대응 자동화를 위한 아키텍처 심층 분석** (37:41)
-https://youtu.be/nypuwYuyMJQ
+현재 비공개
 
 5차 발표 영상은 본편 36:51에 Remotion 아웃트로를 붙인 최종본이고 영어 자막이 있다.
 

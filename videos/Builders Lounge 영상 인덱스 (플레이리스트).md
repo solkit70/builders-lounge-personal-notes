@@ -17,22 +17,22 @@ tags:
 **플레이리스트 (모든 영상이 여기 있다)**
 https://www.youtube.com/playlist?list=PLRQGNaa1hGF0_sFgsAFNzy-f1RjD-tgIT
 
-> 📌 **답변할 때 원칙**: 영상을 언급하면 **반드시 링크를 함께** 준다. 특정 발표를 묻는 질문에는 플레이리스트 링크가 아니라 **그 영상의 개별 링크**를 준다. 아직 공개되지 않은 영상은 「편집 중」이라고 정확히 말한다.
+> 📌 **답변할 때 원칙**: 영상을 언급하면 **반드시 링크를 함께** 준다. 특정 발표를 묻는 질문에는 플레이리스트 링크가 아니라 **그 영상의 개별 링크**를 준다. 아직 공개되지 않은 영상은 「편집 중」이라고 정확히 말한다. 비공개로 바꾼 영상은 「현재 비공개」라고만 말하고 링크를 주지 않는다.
 
-## 영상 전체 목록 (19편 공개)
+## 영상 전체 목록 (21편 · 2편은 현재 비공개)
 
 | # | 제목 | 길이 | 회차 | 링크 |
 |---|---|---:|---|---|
 | 1 | [Builders Lounge] #1 — An AI agent posting for me? GOBI Space / Desktop Hands-on | 25:09 | 1차 | https://youtu.be/AoOhKZ4LoKs |
 | 2 | No Coding Needed — 5 Real AI Products Built by Devs & Non-Devs \| Builders Lounge Meetup #2 | 1:28:24 | 2차 | https://youtu.be/Racs4wG3BtA |
 | 3 | 목사님이 바이브 코딩에 빠져서 만든 앱 [ENG SUB] — 86개 도시로 퍼진 HebronGuide 개발기 | 38:33 | 4차 | https://youtu.be/vXPCbt47rok |
-| 4 | AI agents talked it out and fixed the server — A San Francisco city employee \| Builders Lounge #4 | 20:23 | 4차 | https://youtu.be/e9iMkxUGXfM |
+| 4 | AI agents talked it out and fixed the server — A San Francisco city employee \| Builders Lounge #4 | 20:23 | 4차 | 현재 비공개 |
 | 5 | The AI I built is questioning why I broke the rules [ENG SUB] — Quant agent built after work | 15:54 | 4차 | https://youtu.be/dsl7CZCCAh4 |
 | 6 | The new member knows everything about our group [ENG SUB] — AI Member Bila AI Agent | 18:43 | 4차 | https://youtu.be/5nlVyb6HBR0 |
 | 7 | How to Create a YouTube Video with AI in 36 Minutes — Documentation Makes AI Stronger | 38:33 | 관련 | https://youtu.be/cmC1GFARQus |
 | 8 | I Finally Built an App with AI! But Nobody is Using It — The Development Mindset in the Age of Vibe Coding | 5:45 | 관련 | https://youtu.be/jkXtL5J4rUM |
 | 9 | Vibe coding made building easy. So why does nobody use what I built? | 5:18 | 관련 | https://youtu.be/AHsVMXCbQYk |
-| 10 | 샌프란시스코 공무원의 Multi-Agent AI 시스템 실전 개발기 \| 생생한 경험담과 시행 착오 공유 \| 이어진 토론 - 이것을 해킹에 이용하면??? | 37:41 | 5차 | https://youtu.be/nypuwYuyMJQ |
+| 10 | 샌프란시스코 공무원의 Multi-Agent AI 시스템 실전 개발기 \| 생생한 경험담과 시행 착오 공유 \| 이어진 토론 - 이것을 해킹에 이용하면??? | 37:41 | 5차 | 현재 비공개 |
 | 11 | AI를 평가하는 AI \| 검색 AI를 검증하는 Multi Agent AI 평가 시스템의 설계와 구현 \| Builders Lounge | 19:54 | 5차 | https://youtu.be/FdWigceb1pk |
 | 12 | AI Builds Everything. What Do We Build? \| Jaehee Song \| Builders Lounge [Korean Audio, English CC] | 1:02:34 | 첫 온라인 특강 | https://youtu.be/sL94nQWVVXc |
 | 13 | Meet the Builders Lounge AI Agent @Bila AI: Chat, Post, Talk 1:1 & Publish from Your PC with the CLI | 9:38 | 안내 | https://youtu.be/2B93bTmPlHI |
@@ -42,8 +42,10 @@ https://www.youtube.com/playlist?list=PLRQGNaa1hGF0_sFgsAFNzy-f1RjD-tgIT
 | 17 | AI로 만든 내 프로그램, 누가 쓸까? - 기업이 실제로 돈을 내고 쓰게 되는 조건은? 내 기술이 기업에 팔리도록 가이드 해 주는 커뮤니티 \| CloudBro 이서연 | 37:17 | 11월 모임 | https://youtu.be/_wGHT_Sfv1w |
 | 18 | 개발자가 아니어도, 기획을 몰라도 — AI 전문가와 함께 일하듯 앱을 만드는 법 \| Manyfast 허재혁 · AI 개발 시대의 프로덕트 기획 | 43:36 | 11월 모임 | https://youtu.be/Hk_0iYIeLFY |
 | 19 | 이제는 AI로 돈 벌자 그리고 같이 벌자 \| 아마존·하버드 출신 김성진과 돌아본 빌더스 라운지 2026 키워드 Diversity, 2027 키워드 Sustainability | 44:09 | 멤버 소모임 | https://youtu.be/MCWuu2xAaxA |
+| 20 | 최신 AI Agent에게 40년 전 컴퓨터를 주었더니... 소스 코드 없는 프로그램까지 고친 이야기 \| 아마존 과학자가 옛날 컴퓨터에 빠진 이유 \| 김성진 | 13:39 | 멤버 소모임 | https://youtu.be/NFXIBhetp3E |
+| 21 | 앱 만들 때마다 AI 토큰이 새는 곳, 같은 버튼을 또.. \| 한 번 만든 화면을 다시 꺼내 쓰는 Storybook \| AI 시대 부품 모아 토큰 절약 \| 손민수 | 12:19 | 멤버 소모임 | https://youtu.be/AG7oclai1Bg |
 
-> 제목은 2026-11-11 유튜브 플레이리스트에 보이는 영어 제목 기준. 플레이리스트에 15편이 모두 들어 있다(11/11 확인). 16번은 한국어 제목 그대로이며 플레이리스트에 들어 있다(11/27 확인). 17~19번은 각 업로드 자료 문서의 최종 제목(12/2 · 12/5 · 12/7 공개)이며, 플레이리스트에 들어 있는지는 아직 확인하지 않았다.
+> 제목은 2026-11-11 유튜브 플레이리스트에 보이는 영어 제목 기준. 플레이리스트에 15편이 모두 들어 있다(11/11 확인). 16번은 한국어 제목 그대로이며 플레이리스트에 들어 있다(11/27 확인). 17~21번은 각 업로드 자료 문서의 최종 제목(12/2 · 12/5 · 12/7 · 12/23 공개)이며, 플레이리스트에 들어 있다(12/23 확인). 4번과 10번은 비공개로 바뀌어 플레이리스트에 보이지 않는다(12/23 확인).
 
 > ⚠️ **3차 모임(Coffee Chat)은 영상이 없다.** 카페에서 진행한 비공식 모임이라 녹화하지 않았다.
 
@@ -80,7 +82,7 @@ https://youtu.be/Racs4wG3BtA
 | 발표자 | 제품 | 무슨 이야기인가 | 링크 |
 |---|---|---|---|
 | **김성수** (메인) | **HebronGuide** | 목회자가 코드를 모르는 상태에서 이주민 정착 플랫폼을 만들어 86개 도시로 퍼뜨린 과정. 기술이 아니라 **세계관을 제품으로 옮긴 이야기** | https://youtu.be/vXPCbt47rok (38:33) |
-| **손민수** | **Conductor AI** | 새벽 3시 장애로 팀 전체가 깨어났는데 원인은 로그인 서버의 사소한 이슈였다. **AI 에이전트들이 서로 대화하며 서버를 고치는** 것을 라이브로 시연 | https://youtu.be/e9iMkxUGXfM (20:23) |
+| **손민수** | **Conductor AI** | 새벽 3시 장애로 팀 전체가 깨어났는데 원인은 로그인 서버의 사소한 이슈였다. **AI 에이전트들이 서로 대화하며 서버를 고치는** 것을 라이브로 시연 | 현재 비공개 |
 | **이도규** | **Quant 에이전트** | 퇴근 후 만든 투자 분석 에이전트. **내가 만든 AI가 내가 규칙을 어긴 이유를 되묻는다** | https://youtu.be/dsl7CZCCAh4 (15:54) |
 | **강민석** | **Bila AI** | 모임 기록을 학습한 **AI 멤버**. 새 멤버가 모임의 모든 것을 알고 있다 | https://youtu.be/5nlVyb6HBR0 (18:43) |
 
@@ -88,11 +90,11 @@ https://youtu.be/Racs4wG3BtA
 
 ### 5차 모임 (2026-09-16) — 발표 영상 2편 공개
 
-손민수님과 김진영님 발표 영상이 모두 공개됐다. 김진영님 발표의 자세한 내용은 [[Initiatives/Builders Lounge/videos/2026-09-16 Builders Lounge 5차 김진영 발표 정리]]에서 확인한다.
+김진영님 발표 영상은 공개되어 있고, 손민수님 발표 영상은 현재 비공개다. 김진영님 발표의 자세한 내용은 [[Initiatives/Builders Lounge/videos/2026-09-16 Builders Lounge 5차 김진영 발표 정리]]에서 확인한다.
 
 | 발표 | 상태 |
 |---|---|
-| **손민수 — Multi-Agent AI 시스템** (37:41) | [YouTube 공개](https://youtu.be/nypuwYuyMJQ) · 영어 자막 |
+| **손민수 — Multi-Agent AI 시스템** (37:41) | 현재 비공개 |
 | **김진영 — AI가 AI를 평가하는 시대: 멀티 에이전트 평가 시스템의 설계와 구현** (19:54) | [YouTube 공개](https://youtu.be/FdWigceb1pk) · 한국어 발표 |
 | 박창수 — AI와 함께 몰락해 가는 유튜브 채널을 살린 과정 (10분) | 미정 |
 
@@ -137,6 +139,24 @@ https://youtu.be/MCWuu2xAaxA
 
 → 미팅 정리: [[Initiatives/Builders Lounge/videos/2026-11-29 김성진 님 온라인 미팅 정리 - 빌더스 라운지 2026 회고와 2027 계획 by Claude Code|김성진 님 온라인 미팅 정리]]
 
+### 멤버 소모임 (2026-12-22) — 김성진 님 · 손민수 님 온라인 소모임
+
+12/22 온라인 소모임에서 김성진 · 손민수 · 박창수가 나눈 이야기를 영상 두 편으로 만들었다. 둘 다 한국어 음성이고 영어 자막이 화면에 나온다.
+
+**최신 AI Agent에게 40년 전 컴퓨터를 주었더니... 소스 코드 없는 프로그램까지 고친 이야기 | 김성진** (13:39 · 한국어 · 영어 자막)
+https://youtu.be/NFXIBhetp3E
+
+김성진 님(Amazon Senior Applied Scientist)의 발표 「Enjoy Retro Computing with an AI Agent」. 까다로워서 포기했던 도스 게임과 개발 도구를 AI 에이전트와 함께 다시 켠 경험, 사용법을 잊은 VisiCalc를 AI에게 물어본 이야기, 소스 코드가 없는 실행 파일을 AI가 고친 경험담과 보안 걱정을 담았다.
+
+→ 먼저 읽는 해설 글: [[Initiatives/Builders Lounge/videos/retro-ai|한국어]] · [[Initiatives/Builders Lounge/videos/retro-ai-en|English]]
+
+**앱 만들 때마다 AI 토큰이 새는 곳, 같은 버튼을 또.. | 한 번 만든 화면을 다시 꺼내 쓰는 Storybook | 손민수** (12:19 · 한국어 · 영어 자막)
+https://youtu.be/AG7oclai1Bg
+
+손민수 님이 도자기 공방에 빗대어 들려준 아이디어 「앱은 각자 만들고, 부품은 함께 모으자」. 앱 화면의 부품을 모아 두는 오픈 소스 도구 Storybook을 AI와 함께 쓰는 방법, 애써 만든 앱은 내 것으로 두고 부품만 나누는 약속, 해커톤 대신 부담 없이 모여 만드는 모임 이야기다. 토큰이 실제로 얼마나 줄어드는지는 아직 재 보지 않은 예상이라고 영상에서 밝힌다.
+
+→ Storybook 안내 글: [[Initiatives/Builders Lounge/videos/storybook|Storybook 쉽게 알아보기]]
+
 ## 모임 영상은 아니지만 함께 안내하면 좋은 것
 
 플레이리스트에 함께 들어 있는 영상들이다. **모임 녹화가 아니라 주제 영상**이므로, 그 점을 밝히고 안내한다.
@@ -166,13 +186,13 @@ https://youtu.be/MCWuu2xAaxA
 → 회차를 확인하고, 그 회차의 **한 줄 요약 + 영상 링크 + 정리 문서**를 함께 준다.
 
 **「5차 모임 영상은요?」**
-→ 손민수님 발표는 https://youtu.be/nypuwYuyMJQ, 김진영님 발표는 https://youtu.be/FdWigceb1pk 에서 볼 수 있다. 김진영님 발표의 시스템 구조와 Q&A는 [[Initiatives/Builders Lounge/videos/2026-09-16 Builders Lounge 5차 김진영 발표 정리]]에서 확인한다. 자세한 모임 맥락은 5차 모임 정리 문서에서 확인한다.
+→ 김진영님 발표는 https://youtu.be/FdWigceb1pk 에서 볼 수 있다. 손민수님 발표 영상은 현재 비공개라 링크를 주지 않는다. 김진영님 발표의 시스템 구조와 Q&A는 [[Initiatives/Builders Lounge/videos/2026-09-16 Builders Lounge 5차 김진영 발표 정리]]에서 확인한다. 자세한 모임 맥락은 5차 모임 정리 문서에서 확인한다.
 
 **「3차 영상은 왜 없어요?」**
 → 카페에서 한 비공식 커피챗이라 **녹화하지 않았다**고 답한다.
 
 **「멀티 에이전트 / 장애 대응 이야기가 궁금해요」**
-→ 4차의 손민수 님 영상(https://youtu.be/e9iMkxUGXfM)과 5차 후속 발표(https://youtu.be/nypuwYuyMJQ)를 안내한다.
+→ 김진영 님의 5차 발표(멀티 에이전트로 AI를 평가하는 시스템, https://youtu.be/FdWigceb1pk)를 안내한다. 손민수 님의 4차 · 5차 발표 영상은 현재 비공개라 링크를 주지 않는다.
 
 ## 관련
 

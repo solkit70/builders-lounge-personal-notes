@@ -161,14 +161,14 @@ https://youtu.be/AoOhKZ4LoKs
 상세 기록 → `videos/2026-09-16 Builders Lounge 5차 모임 정리.md`
 전사본(한국어·영어 279문장) → `Ingest/Transcripts/Builders_Lounge/2026-09-16 Builders Lounge 5th Meeting - 손민수 Multi-Agent AI - transcript.md`
 발표 자료 → `assets/presentations/2026-09-16 손민수 - Multi-Agent AI 시스템 (5차 모임 발표자료).html`
-손민수님 발표 영상 → https://youtu.be/nypuwYuyMJQ (37:41, 영어 자막)
+손민수님 발표 영상 → 현재 비공개
 김진영님 전사 검토본 → `AI/Research/2026-09-23 Builders Lounge 5차 김진영 발표 - 한국어 전사 검토 by Codex.md`
 김진영님 발표 슬라이드 → https://agentic-eval-pkm-2026.lifidea.chatgpt.site/#s1
 김진영님 영상 상태 → 공개 완료: https://youtu.be/FdWigceb1pk (약 19분 54초)
 
 ### Q. 5차 발표 영상은 어디서 볼 수 있나요?
 
-손민수님의 「Multi-Agent AI 시스템」 발표 영상은 https://youtu.be/nypuwYuyMJQ (37분 41초), 김진영님의 「AI가 AI를 평가하는 시대: 멀티 에이전트 평가 시스템의 설계와 구현」 발표 영상은 https://youtu.be/FdWigceb1pk (약 19분 54초)에서 볼 수 있습니다. 김진영님 발표는 사용자·평가·검토 에이전트로 검색 AI를 비교하는 평가 시스템을 다룹니다. 상세 기록은 [[Initiatives/Builders Lounge/videos/2026-09-16 Builders Lounge 5차 김진영 발표 정리]]를 참고하세요.
+손민수님의 「Multi-Agent AI 시스템」 발표 영상은 현재 비공개입니다. 김진영님의 「AI가 AI를 평가하는 시대: 멀티 에이전트 평가 시스템의 설계와 구현」 발표 영상은 https://youtu.be/FdWigceb1pk (약 19분 54초)에서 볼 수 있습니다. 김진영님 발표는 사용자·평가·검토 에이전트로 검색 AI를 비교하는 평가 시스템을 다룹니다. 상세 기록은 [[Initiatives/Builders Lounge/videos/2026-09-16 Builders Lounge 5차 김진영 발표 정리]]를 참고하세요.
 
 ## 김진영님 발표: 평가 시스템은 어떻게 동작하나요?
 

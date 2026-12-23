@@ -55,7 +55,7 @@ sources:
 
 | | 발표 | 상태 |
 |---|---|---|
-| **[Main Speaker]** | **손민수 — Multi-Agent AI 시스템: 시스템 장애 대응 자동화를 위한 아키텍처 심층 분석** (36:51) | ✅ 영상 공개 · [YouTube](https://youtu.be/nypuwYuyMJQ) (최종본 37:41, 영어 자막) |
+| **[Main Speaker]** | **손민수 — Multi-Agent AI 시스템: 시스템 장애 대응 자동화를 위한 아키텍처 심층 분석** (36:51) | 영상 현재 비공개 (최종본 37:41, 영어 자막) |
 | **[발표]** | **김진영 — AI가 AI를 평가하는 시대: 멀티 에이전트 평가 시스템의 설계와 구현** | ✅ 영상 공개 · [YouTube](https://youtu.be/FdWigceb1pk) (최종본 약 19:54, 한국어 발표) |
 | **[10분 발표]** | **박창수 — AI와 함께 몰락해 가는 유튜브 채널을 살린 과정** | 데이터 분석 파이프라인과 회생 전략 공유 |
 
@@ -78,7 +78,7 @@ sources:
 
 ## 영상 공개 상태
 
-- **손민수님 발표** — 2026-09-25 공개. 최종 영상 37:41: https://youtu.be/nypuwYuyMJQ
+- **손민수님 발표** — 현재 비공개 (최종 영상 37:41)
 - **김진영님 발표** — 인트로와 본편을 합친 최종 영상 공개: https://youtu.be/FdWigceb1pk. 전사 검토본과 Bila AI용 상세 발표 기록을 별도 정리했다.
 
 ### 기억에 남는 숫자와 장면
@@ -137,7 +137,7 @@ Qdrant 를 어떻게 골랐느냐는 김진영 님의 질문에 나온 답이 �
 - 5차 모임 사전 안내 → [[Initiatives/Builders Lounge/newsletters/2026-09-07 Builders Lounge 뉴스레터 - 5차 모임 확정 안내\|9/7 뉴스레터]]
 - 4차 모임(손민수 님 첫 발표 「AI들이 서로 대화하더니 서버를 고쳤습니다」) → [[Initiatives/Builders Lounge/videos/2026-08-06 Builders Lounge 4차 모임 정리\|4차 모임 정리]]
 - 전체 FAQ → [[Initiatives/Builders Lounge/videos/Builders Lounge 모임 전체 FAQ (1~5차)\|모임 전체 FAQ]]
-- 손민수님 5차 발표 영상 → https://youtu.be/nypuwYuyMJQ
+- 손민수님 5차 발표 영상 → 현재 비공개
 - 김진영님 전사 검토본 → [[Research/2026-09-23 Builders Lounge 5차 김진영 발표 - 한국어 전사 검토 by Codex]]
 - 김진영님 발표 상세 기록 → [[Initiatives/Builders Lounge/videos/2026-09-16 Builders Lounge 5차 김진영 발표 정리]]
 - 김진영님 YouTube 업로드 자료 → [[Research/2026-09-29 Builders Lounge 5차 김진영 발표 YouTube 업로드 자료 by Codex]]

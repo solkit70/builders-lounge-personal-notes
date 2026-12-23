@@ -25,7 +25,7 @@ tags:
 | [김성진](Kim-Sung-Jin-BrainTraining/profile.md) | Brain Training Board Games | 2차 | 2차 | — |
 | [김진영](Kim-Jin-young-TrailsMap/profile.md) | Washington State Leisure Map · 검색 AI 평가 | 2차 | 2차 · 5차 | 2차 영상은 전체 녹화본에 포함 · 5차 [발표 영상 공개](https://youtu.be/FdWigceb1pk) |
 | [박창수](Park-Changsoo-BuildersLounge/profile.md) | 기록 저장소 · Bila AI (공동) | 1차 | 2차 | — |
-| [손민수](Son-Minsu-ConductorAI/profile.md) | Conductor AI | 2차 | 2·4차 · 5차 메인 | [4차④](https://youtu.be/e9iMkxUGXfM) · [5차](https://youtu.be/nypuwYuyMJQ) |
+| [손민수](Son-Minsu-ConductorAI/profile.md) | Conductor AI | 2차 | 2·4차 · 5차 메인 | 4차④ · 5차 (현재 비공개) |
 | [이도규](Lee-Dokyu-Quant/profile.md) | Quant 퀀트 투자 에이전트 | 2차 | 4차 | [4차③](https://youtu.be/dsl7CZCCAh4) |
 | [송재희](Song-Jae-hee-Build-with-AI/profile.md) | Build with AI (교재) | — | **첫 온라인 특강 강사** (2026-10-21) | — |
 
