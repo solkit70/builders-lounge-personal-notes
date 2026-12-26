@@ -5,6 +5,8 @@
 **Read this before you watch Sung-Jin Kim's talk, "Enjoy Retro Computing with an AI Agent"**  
 Builders Lounge online meetup · December 22, 2026 · [Open the 7 slides](http://braintraining-boardgames-319297116860.s3-website-us-west-2.amazonaws.com/retro-by-ai/#1)
 
+▶ **[Watch Sung-Jin Kim's talk (YouTube, 14 min)](https://youtu.be/NFXIBhetp3E)** · In Korean, with English subtitles on screen
+
 ![Slide 1: cover, Enjoy Retro Computing with an AI Agent](images/retro-ai/slide-1.jpg)
 
 You find some old photos. The files are fine, and you still have the program you used to edit them. But what if that program only runs on a 30-year-old computer? You finally get it on the screen, and now you can't remember which key opens a photo.
@@ -115,5 +117,7 @@ There is a gap between "it runs again" and "it calculates correctly, as it used 
 ## What would you bring back?
 
 Think of one old file, or one tool you used to love. Write down which computer you used it on, how far you got the last time, and what you would see on the screen if it worked again. Those three lines can be your first question to an AI.
+
+▶ **[Now watch the talk (YouTube, 14 min)](https://youtu.be/NFXIBhetp3E)**
 
 *This viewing guide was prepared by Catch Up AI from Sung-Jin Kim's talk at the Builders Lounge online meetup and the conversation that followed. The photo and bakery examples were added to help explain the ideas. Slide numbers follow the original slides. This is an English version of the [Korean guide](retro-ai.md).*

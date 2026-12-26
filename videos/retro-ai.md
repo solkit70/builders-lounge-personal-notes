@@ -5,6 +5,8 @@
 **김성진 님의 〈Enjoy Retro Computing with an AI Agent〉를 보기 전에**  
 Builders Lounge 온라인 모임 · 2026년 12월 22일 · [발표 자료 7장 열기](http://braintraining-boardgames-319297116860.s3-website-us-west-2.amazonaws.com/retro-by-ai/#1)
 
+▶ **[김성진 님 발표 영상 보기 (YouTube, 14분)](https://youtu.be/NFXIBhetp3E)**
+
 ![발표 1장: 표지 — Enjoy Retro Computing with an AI Agent](images/retro-ai/slide-1.jpg)
 
 오래된 사진을 발견했습니다. 파일도 멀쩡하고, 사진을 편집하던 프로그램도 남아 있습니다. 그런데 그 프로그램을 실행하려면 30년 전 컴퓨터가 필요하다면 어떨까요? 어렵게 화면을 띄웠더니 이번에는 사진을 여는 단축키가 생각나지 않습니다.
@@ -115,5 +117,7 @@ Builders Lounge 온라인 모임 · 2026년 12월 22일 · [발표 자료 7장 �
 ## 여러분이라면 무엇을 다시 켜 보시겠어요?
 
 오래된 파일 하나, 예전에 좋아했던 도구 하나를 떠올려 보세요. 어느 컴퓨터에서 썼는지, 마지막으로 어디까지 됐는지, 다시 성공한다면 화면에 무엇이 보일지 적어 보세요. 이 세 줄이 AI에게 건넬 첫 질문이 됩니다.
+
+▶ **[이제 영상으로 만나 보세요 (YouTube, 14분)](https://youtu.be/NFXIBhetp3E)**
 
 *이 글은 빌더스라운지 온라인 모임에서 김성진 님이 발표한 내용과 이어진 대화를 바탕으로 Catch Up AI가 정리한 시청 안내서입니다. 사진과 빵집 사례는 이해를 돕기 위해 추가했습니다. 장 번호는 발표 자료를 따릅니다.*
