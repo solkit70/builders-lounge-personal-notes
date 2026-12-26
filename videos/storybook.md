@@ -3,6 +3,8 @@
 **화면 부품을 한곳에 모아 두고, 사람도 AI도 다시 꺼내 쓰는 방법**  
 Builders Lounge · 2026년 12월 23일 정리 · Storybook 11.1 기준 · [English summary](#english-summary)
 
+▶ **[손민수 님 이야기 영상 보기 (YouTube, 12분)](https://youtu.be/AG7oclai1Bg)**
+
 앱을 하나 만들었습니다. 저장 버튼도 있고, 날짜를 고르는 달력도 있습니다. 다음 앱을 만들 때 AI에게 부탁하면 버튼과 달력을 또 새로 만듭니다. 비슷하게 생겼지만 색도 다르고 동작도 조금씩 다릅니다.
 
 이미 만든 것을 다시 쓰면 어떨까요? 그러려면 **무엇을 만들어 두었는지 한눈에 보이는 곳**이 필요합니다. Storybook이 그런 곳입니다.
@@ -169,7 +171,11 @@ Storybook은 부품을 보여 주는 곳입니다. 다른 앱에 가져다 쓰�
 
 처음부터 모든 부품을 옮길 필요는 없습니다. **세 번 넘게 다시 만든 부품 하나**를 골라 보세요. 다음 앱에서 실제로 다시 쓰게 되는지 보고 늘려 가면 됩니다.
 
+▶ **[이제 영상으로 만나 보세요 (YouTube, 12분)](https://youtu.be/AG7oclai1Bg)**
+
 ## English summary
+
+▶ **[Watch Minsu Sohn's idea (YouTube, 12 min)](https://youtu.be/AG7oclai1Bg)** · In Korean, with English subtitles on screen
 
 **Storybook is a free, open-source workshop for UI components.** You build, view, test, and document parts such as buttons, cards, and calendars without running your whole app. Each saved state of a component is called a *story*.
 
